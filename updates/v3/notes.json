@@ -1,0 +1,22 @@
+{
+  "3": {
+    "version": "v1.3",
+    "title": "Study Music, Solo Chess & Study Path Update",
+    "highlights": [
+      "Added two new Study Music tracks and refreshed the music catalog",
+      "Upgraded Solo Chess Table patterns, layout, and controls",
+      "Refined Vocab Speed Review and Stage 2 study path"
+    ]
+  },
+  "4": {
+    "version": "v1.4",
+    "title": "Startup, Chapter Review, and Class Online Beta",
+    "highlights": [
+      "Fixes startup when the local update marker is missing.",
+      "Adds submit-before-reveal scoring for Chapters 16-25 reading practice, with English translations, Arabic evidence, and bilingual speaking models.",
+      "Adds a class online lobby and a private feedback form.",
+      "Updates the Mac launcher and shows release highlights.",
+      "Adds Chapter 17 Study Music: One Line Across the Strait (Track B)."
+    ]
+  }
+}
