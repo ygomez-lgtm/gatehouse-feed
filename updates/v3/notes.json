@@ -18,5 +18,14 @@
       "Updates the Mac launcher and shows release highlights.",
       "Adds Chapter 17 Study Music: One Line Across the Strait (Track B)."
     ]
+  },
+  "5": {
+    "version": "Sequence 5",
+    "title": "Gatehouse Desktop 2.0 is available",
+    "highlights": [
+      "Choose Open Updater to find the 2.0 ZIP and the separate Mac button setup together.",
+      "On Mac, download the optional setup page after unzipping 2.0; use the one-time Copy Setup instructions only if your school allows it.",
+      "Already downloaded 2.0? Get just the Mac setup page. No need to download the ZIP again."
+    ]
   }
 }
